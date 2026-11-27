@@ -25,7 +25,7 @@
 
 <img src="docs/assets/section-divider.svg" width="100%" alt="" />
 
-## 👋 What Is This Project? (In Plain English)
+## 👋 What Is This Project?
 
 Most AI tutorials only show you how to build a **text chatbot**.  
 Real life is messier! When something breaks on your computer or cloud server, you usually have:
