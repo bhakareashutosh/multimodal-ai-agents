@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 250" width="100%" height="250" role="img" aria-label="Four Agent Superpowers 3D Cards">
+  <defs>
+    <filter id="cardDrop" x="-10%" y="-10%" width="125%" height="135%">
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#020617" flood-opacity="0.7"/>
+    </filter>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0B0F19"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1: SEE -->
+  <g transform="translate(15, 18)" filter="url(#cardDrop)">
+    <rect x="5" y="8" width="265" height="205" rx="16" fill="#072F49" opacity="0.55"/>
+    <rect x="0" y="0" width="265" height="205" rx="16" fill="url(#cardBg)" stroke="#38BDF8" stroke-width="1.6"/>
+    <rect x="20" y="20" width="52" height="52" rx="14" fill="#0C4A6E" stroke="#38BDF8"/>
+    <ellipse cx="46" cy="46" rx="15" ry="10" fill="none" stroke="#7DD3FC" stroke-width="2.4"/>
+    <circle cx="46" cy="46" r="5" fill="#38BDF8">
+      <animate attributeName="cx" values="43;49;43" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <text x="20" y="104" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="20" font-weight="800">1. It Can SEE</text>
+    <text x="20" y="132" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.5">Upload any error screenshot,</text>
+    <text x="20" y="152" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.5">terminal window, or diagram.</text>
+    <text x="20" y="182" fill="#38BDF8" font-family="Consolas, monospace" font-size="12" font-weight="700">Vision Agent • Gemini 3.8</text>
+  </g>
+
+  <!-- Card 2: HEAR -->
+  <g transform="translate(303, 18)" filter="url(#cardDrop)">
+    <rect x="5" y="8" width="265" height="205" rx="16" fill="#064E3B" opacity="0.55"/>
+    <rect x="0" y="0" width="265" height="205" rx="16" fill="url(#cardBg)" stroke="#34D399" stroke-width="1.6"/>
+    <rect x="20" y="20" width="52" height="52" rx="14" fill="#064E3B" stroke="#34D399"/>
+    <rect x="34" y="38" width="5" height="16" rx="2.5" fill="#6EE7B7">
+      <animate attributeName="height" values="10;22;10" dur="1s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="41;35;41" dur="1s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="44" y="32" width="5" height="28" rx="2.5" fill="#34D399">
+      <animate attributeName="height" values="26;12;26" dur="0.9s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="33;40;33" dur="0.9s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="54" y="38" width="5" height="16" rx="2.5" fill="#6EE7B7">
+      <animate attributeName="height" values="12;24;12" dur="1.1s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="40;34;40" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
+    <text x="20" y="104" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="20" font-weight="800">2. It Can HEAR</text>
+    <text x="20" y="132" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.5">Send audio clips or talk live</text>
+    <text x="20" y="152" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.5">with real-time voice replies.</text>
+    <text x="20" y="182" fill="#34D399" font-family="Consolas, monospace" font-size="12" font-weight="700">Audio + Gemini 3.8 Live</text>
+  </g>
+
+  <!-- Card 3: READ & REMEMBER -->
+  <g transform="translate(591, 18)" filter="url(#cardDrop)">
+    <rect x="5" y="8" width="265" height="205" rx="16" fill="#78350F" opacity="0.5"/>
+    <rect x="0" y="0" width="265" height="205" rx="16" fill="url(#cardBg)" stroke="#FBBF24" stroke-width="1.6"/>
+    <rect x="20" y="20" width="52" height="52" rx="14" fill="#451A03" stroke="#FBBF24"/>
+    <rect x="34" y="31" width="24" height="30" rx="3" fill="none" stroke="#FCD34D" stroke-width="2.2"/>
+    <line x1="39" y1="40" x2="53" y2="40" stroke="#FBBF24" stroke-width="2"/>
+    <line x1="39" y1="47" x2="53" y2="47" stroke="#FBBF24" stroke-width="2"/>
+    <line x1="39" y1="54" x2="48" y2="54" stroke="#FBBF24" stroke-width="2"/>
+    <text x="20" y="104" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="20" font-weight="800">3. Reads &amp; Remembers</text>
+    <text x="20" y="132" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.5">Reads PDFs &amp; configs, and saves</text>
+    <text x="20" y="152" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.5">past fixes in SQLite memory.</text>
+    <text x="20" y="182" fill="#FBBF24" font-family="Consolas, monospace" font-size="12" font-weight="700">Docs Agent • SQLite DB</text>
+  </g>
+
+  <!-- Card 4: THINK & ACT SAFELY -->
+  <g transform="translate(879, 18)" filter="url(#cardDrop)">
+    <rect x="5" y="8" width="265" height="205" rx="16" fill="#4C1D95" opacity="0.55"/>
+    <rect x="0" y="0" width="265" height="205" rx="16" fill="url(#cardBg)" stroke="#C084FC" stroke-width="1.6"/>
+    <rect x="20" y="20" width="52" height="52" rx="14" fill="#3B0764" stroke="#C084FC"/>
+    <path d="M46 31 L59 36 V46 C59 54 53 60 46 63 C39 60 33 54 33 46 V36 Z" fill="none" stroke="#E9D5FF" stroke-width="2.2"/>
+    <polyline points="41,47 45,51 52,42" fill="none" stroke="#34D399" stroke-width="2.5"/>
+    <text x="20" y="104" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="20" font-weight="800">4. Acts Safely</text>
+    <text x="20" y="132" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.5">Gives simple step-by-step fixes.</text>
+    <text x="20" y="152" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.5">Never runs risky commands alone.</text>
+    <text x="20" y="182" fill="#C084FC" font-family="Consolas, monospace" font-size="12" font-weight="700">ADK Workflow • Safety Gate</text>
+  </g>
+</svg>

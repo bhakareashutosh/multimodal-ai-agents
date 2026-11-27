@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 270" width="100%" height="270" role="img" aria-label="Animated Multi-Agent Lab Assistant Pipeline">
+  <defs>
+    <linearGradient id="pipeBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090E1A"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <filter id="glowDot" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1160" height="270" rx="18" fill="url(#pipeBg)" stroke="#1E293B" stroke-width="1.8"/>
+  <text x="34" y="38" fill="#7DD3FC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" font-weight="800" letter-spacing="1">
+    LIVE ANIMATED FLOW — HOW THE AI LAB ASSISTANT SOLVES AN ERROR
+  </text>
+
+  <!-- Connector Paths -->
+  <path id="p12" d="M 262 145 L 328 145" stroke="#334155" stroke-width="3" stroke-dasharray="6 5"/>
+  <path id="p23" d="M 552 145 L 618 145" stroke="#334155" stroke-width="3" stroke-dasharray="6 5"/>
+  <path id="p34" d="M 842 145 L 908 145" stroke="#334155" stroke-width="3" stroke-dasharray="6 5"/>
+
+  <!-- Animated Moving Packets -->
+  <circle r="6" fill="#38BDF8" filter="url(#glowDot)">
+    <animateMotion dur="1.6s" repeatCount="indefinite" path="M 262 145 L 328 145"/>
+  </circle>
+  <circle r="6" fill="#34D399" filter="url(#glowDot)">
+    <animateMotion dur="1.6s" begin="0.5s" repeatCount="indefinite" path="M 552 145 L 618 145"/>
+  </circle>
+  <circle r="6" fill="#C084FC" filter="url(#glowDot)">
+    <animateMotion dur="1.6s" begin="1.0s" repeatCount="indefinite" path="M 842 145 L 908 145"/>
+  </circle>
+
+  <!-- Step 1 -->
+  <g transform="translate(34, 68)">
+    <rect x="4" y="6" width="228" height="154" rx="14" fill="#082F49" opacity="0.6"/>
+    <rect width="228" height="154" rx="14" fill="#111827" stroke="#38BDF8" stroke-width="1.8"/>
+    <text x="18" y="34" fill="#38BDF8" font-family="Consolas, monospace" font-size="12" font-weight="700">STEP 01 • INPUT</text>
+    <text x="18" y="64" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800">📸 Upload Issue</text>
+    <text x="18" y="92" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="13">Screenshot of an error,</text>
+    <text x="18" y="111" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="13">voice clip, or config file</text>
+    <text x="18" y="136" fill="#BAE6FD" font-family="Consolas, monospace" font-size="11.5">Linux • Docker • K8s</text>
+  </g>
+
+  <!-- Step 2 -->
+  <g transform="translate(324, 68)">
+    <rect x="4" y="6" width="228" height="154" rx="14" fill="#064E3B" opacity="0.6"/>
+    <rect width="228" height="154" rx="14" fill="#111827" stroke="#34D399" stroke-width="1.8"/>
+    <text x="18" y="34" fill="#34D399" font-family="Consolas, monospace" font-size="12" font-weight="700">STEP 02 • PERCEIVE</text>
+    <text x="18" y="64" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800">👁️ Extract Clue</text>
+    <text x="18" y="92" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="13">Vision Agent reads exact</text>
+    <text x="18" y="111" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="13">error lines &amp; pod names</text>
+    <text x="18" y="136" fill="#A7F3D0" font-family="Consolas, monospace" font-size="11.5">vision_evidence_extractor</text>
+  </g>
+
+  <!-- Step 3 -->
+  <g transform="translate(614, 68)">
+    <rect x="4" y="6" width="228" height="154" rx="14" fill="#78350F" opacity="0.55"/>
+    <rect width="228" height="154" rx="14" fill="#111827" stroke="#FBBF24" stroke-width="1.8"/>
+    <text x="18" y="34" fill="#FBBF24" font-family="Consolas, monospace" font-size="12" font-weight="700">STEP 03 • CHECK TOOLS</text>
+    <text x="18" y="64" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800">🔍 Runbook + DB</text>
+    <text x="18" y="92" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="13">Searches runbooks, past</text>
+    <text x="18" y="111" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="13">fixes &amp; safe CLI checks</text>
+    <text x="18" y="136" fill="#FDE68A" font-family="Consolas, monospace" font-size="11.5">diagnostic_investigator</text>
+  </g>
+
+  <!-- Step 4 -->
+  <g transform="translate(904, 68)">
+    <rect x="4" y="6" width="222" height="154" rx="14" fill="#4C1D95" opacity="0.6"/>
+    <rect width="222" height="154" rx="14" fill="#111827" stroke="#C084FC" stroke-width="1.8"/>
+    <text x="18" y="34" fill="#C084FC" font-family="Consolas, monospace" font-size="12" font-weight="700">STEP 04 • SOLVE</text>
+    <text x="18" y="64" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800">✅ Simple Guide</text>
+    <text x="18" y="92" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="13">Plain-English explanation</text>
+    <text x="18" y="111" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="13">+ copyable safe commands</text>
+    <text x="18" y="136" fill="#E9D5FF" font-family="Consolas, monospace" font-size="11.5">LabTroubleshootingReport</text>
+  </g>
+</svg>
