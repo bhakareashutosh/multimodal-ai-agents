@@ -66,13 +66,13 @@ Here is how our flagship **AI DevOps Lab Assistant** diagnoses a broken Linux, D
 
 ```mermaid
 flowchart LR
-    U["🧑‍💻 You\n(Text / Image / Voice / PDF)"] --> R["🧭 Root Coordinator\n(Google ADK)"]
-    R --> V["👁️ Vision Agent\n(Eyes)"]
-    R --> A["🎙️ Audio Agent\n(Ears)"]
-    R --> D["📄 Document Agent\n(PDF & Configs)"]
-    R --> B["🧠 Reasoning Agent\n(Brain)"]
-    V & A & D & B --> T["🛠️ Safe Read-Only Tools\n+ SQLite Memory"]
-    T --> G["✅ Clear Answer\n+ Copyable Commands"]
+    U["🧑‍💻 You (Image / Voice / PDF)"] --> R["🧭 Root Coordinator (ADK)"]
+    R --> V["👁️ Vision Agent (Eyes)"]
+    R --> A["🎙️ Audio Agent (Ears)"]
+    R --> D["📄 Document Agent (Docs)"]
+    R --> B["🧠 Reasoning Agent (Brain)"]
+    V & A & D & B --> T["🛠️ Safe Read-Only Tools + SQLite"]
+    T --> G["✅ Simple Fix + Safe Commands"]
 ```
 
 <img src="docs/assets/section-divider.svg" width="100%" alt="" />
