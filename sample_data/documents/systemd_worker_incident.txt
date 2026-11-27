@@ -1,0 +1,17 @@
+Incident Log: order-worker.service Failure on ubuntu-prod-node-02
+Timestamp: 2026-11-27T08:10:14Z
+
+--- systemctl status order-worker.service ---
+● order-worker.service - ACME Background Order Processor
+     Loaded: loaded (/etc/systemd/system/order-worker.service; enabled)
+     Active: failed (Result: exit-code) since Fri 2026-11-27 08:10:14 UTC; 45s ago
+    Process: 9412 ExecStart=/opt/acme/bin/start_worker.sh (code=exited, status=203/EXEC)
+   Main PID: 9412 (code=exited, status=203/EXEC)
+
+--- ls -la /opt/acme/bin/start_worker.sh ---
+-rw-r--r-- 1 root root 412 Nov 27 08:09 /opt/acme/bin/start_worker.sh
+
+--- head -n 3 /opt/acme/bin/start_worker.sh ---
+# Missing #!/usr/bin/env bash shebang on line 1 and missing +x execute bit!
+export WORKER_CONCURRENCY=4
+exec python3 -m acme_worker.main
